@@ -83,5 +83,19 @@ The `-ea` flag enables assertions during execution.
 
 ---
 
+### Testing & Verification
 
+This project demonstrates:
+
+Delegation of notification behavior.
+
+Interchangeability of notification services.
+
+No modification required to core logic when extending the system.
+
+To verify functionality:
+
+Instantiate AlertSystem with different implementations of NotificationMedium.
+
+Confirm correct output behavior for each notification type.
 
